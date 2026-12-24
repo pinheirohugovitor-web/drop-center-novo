@@ -367,10 +367,16 @@ function fecharModal(){ $("modal").classList.remove("show"); }
 document.addEventListener("keydown", e => { if (e.key === "Escape") fecharModal(); });
 
 $("btnCarrinho").onclick = abrirCarrinho;
-$("busca").oninput = e => {
-  const q = norm(e.target.value.trim());
-  renderProdutos(produtos.filter(p => norm(p.nome + " " + p.specs).includes(q)));
-};
+function buscar(rolar){
+  const palavras = norm($("busca").value.trim()).split(/\s+/);
+  const achados = produtos.filter(p => palavras.every(w => norm(p.nome + " " + p.specs).includes(w)));
+  renderProdutos(achados);
+  if (!achados.length) $("grid").innerHTML = '<p>Nenhum produto encontrado. Tente outra palavra, como "ventilador" ou "fogão".</p>';
+  if (rolar) $("produtos").scrollIntoView({ behavior: "smooth" });
+}
+$("busca").oninput = () => buscar(false);
+$("busca").onkeydown = e => { if (e.key === "Enter") { buscar(true); e.target.blur(); } };
+document.querySelector(".search button").onclick = () => buscar(true);
 
 // ===== AVALIAÇÕES (só reais) =====
 function renderAvaliacoes(){
