@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drop Center | Compre com segurança</title>
+<link rel="icon" type="image/svg+xml" href="logo-icone.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dc.css">
+</head>
+<body>
+
+<div class="promo" id="promoBar">
+  <span class="pulso"></span>
+  <span>🔥 <b>OFERTA RELÂMPAGO</b> termina em</span>
+  <b class="promo-tempo" data-timer>--</b>
+</div>
+
+<div class="topbar">🚚 Entrega para todo o Brasil &nbsp;•&nbsp; 🔒 Compra 100% segura &nbsp;•&nbsp; 💳 Em até 12x no cartão</div>
+
+<header class="header">
+  <a class="logo" href="dc.html"><svg class="logo-svg" viewBox="0 0 120 120" width="40" height="40" aria-hidden="true"><path d="M60 6 C60 6 18 52 18 76 A42 42 0 0 0 102 76 C102 52 60 6 60 6Z" fill="#fff"/><path fill="#0b4fd6" fill-rule="evenodd" d="M44 60 H62 A18 18 0 0 1 62 96 H44 Z M54 69 V87 H62 A9 9 0 0 0 62 69 Z"/><circle cx="86" cy="96" r="5" fill="#ffc400"/></svg> Drop<b>Center</b></a>
+  <div class="search">
+    <input id="busca" type="text" placeholder="Pesquisar na Drop Center">
+    <button aria-label="Buscar">🔍</button>
+  </div>
+  <div class="acoes">
+    <a href="#contato">Atendimento</a>
+    <button class="carrinho" id="btnCarrinho">🛒 Carrinho <span id="qtd">0</span></button>
+  </div>
+</header>
+
+<nav class="nav">
+  <a href="#produtos">Ofertas do Dia</a>
+  <a href="#produtos">Climatização</a>
+  <a href="#garantias">Garantias</a>
+  <a href="#avaliacoes">Avaliações</a>
+  <a href="#faq">Dúvidas</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-txt">
+    <span class="tag">OFERTA RELÂMPAGO</span>
+    <h1>R$ 1.000 de desconto em climatização</h1>
+    <p>Aquecedor + ar condicionado 2 em 1. Qualidade, procedência e atendimento humano do começo ao fim.</p>
+    <div class="timer" id="heroTimer">
+      <div class="timer-titulo">⏳ A promoção termina em</div>
+      <div class="timer-caixas">
+        <div><b id="tD">00</b><small>dias</small></div>
+        <div><b id="tH">00</b><small>horas</small></div>
+        <div><b id="tM">00</b><small>min</small></div>
+        <div><b id="tS">00</b><small>seg</small></div>
+      </div>
+      <div class="barra"><i id="barraTempo"></i></div>
+    </div>
+    <a class="btn" href="#produtos">Ver oferta</a>
+  </div>
+  <img src="produto-aquecedor.png" alt="Aquecedor e ar condicionado 2 em 1">
+</section>
+
+<section class="selos">
+  <div><span>🔒</span><b>Pagamento seguro</b><small>Dados protegidos</small></div>
+  <div><span>🚚</span><b>Envio rastreado</b><small>Acompanhe seu pedido</small></div>
+  <div><span>↩️</span><b>7 dias para desistir</b><small>Direito do consumidor</small></div>
+  <div><span>💬</span><b>Suporte humano</b><small>Atendimento via WhatsApp</small></div>
+</section>
+
+<section id="produtos" class="bloco">
+  <h2>Ofertas do dia</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="garantias" class="bloco claro">
+  <h2>Por que comprar na Drop Center?</h2>
+  <div class="cards">
+    <div class="card"><h3>🛡️ Compra protegida</h3><p>Se algo não sair como combinado, resolvemos com você, com transparência.</p></div>
+    <div class="card"><h3>📦 Envio acompanhado</h3><p>Você recebe o código de rastreio e acompanha cada etapa da entrega.</p></div>
+    <div class="card"><h3>📞 Atendimento direto</h3><p>Fale com uma pessoa de verdade antes e depois da compra.</p></div>
+  </div>
+</section>
+
+<section id="avaliacoes" class="bloco">
+  <h2>O que os clientes dizem</h2>
+  <p class="aviso" id="aviso"></p>
+  <div class="cards" id="reviews"></div>
+</section>
+
+<section id="faq" class="bloco claro">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Qual o prazo de entrega?</summary><p>Informado no fechamento do pedido, conforme seu CEP.</p></details>
+  <details><summary>Posso desistir da compra?</summary><p>Sim. Em compras online você tem 7 dias após o recebimento para desistir.</p></details>
+ 
+  <details><summary>O modelo enviado pode variar?</summary><p>Sim. Modelo novo ou antigo pode ser enviado, sempre com as mesmas especificações (2000W, 220V).</p></details>
+</section>
+
+<footer id="contato" class="footer">
+  <div>
+    <div class="logo branco"><svg class="logo-svg" viewBox="0 0 120 120" width="40" height="40" aria-hidden="true"><path d="M60 6 C60 6 18 52 18 76 A42 42 0 0 0 102 76 C102 52 60 6 60 6Z" fill="#fff"/><path fill="#0b4fd6" fill-rule="evenodd" d="M44 60 H62 A18 18 0 0 1 62 96 H44 Z M54 69 V87 H62 A9 9 0 0 0 62 69 Z"/><circle cx="86" cy="96" r="5" fill="#ffc400"/></svg> Drop<b>Center</b></div>
+   
+    <p>WhatsApp: (13) 98201-9807 • oficialdropcenter@gmail.com</p>
+  </div>
+  <div><b>Institucional</b><p><a href="troca-devolucao.html">Troca e devolução</a></p><p><a href="garantia.html">Garantia</a></p><p><a href="privacidade.html">Política de privacidade</a></p><p><a href="termos.html">Termos de uso</a></p></div>
+  <small>© 2026 Drop Center. Todos os direitos reservados.</small>
+</footer>
+
+<div class="modal" id="modal" onclick="if(event.target===this)fecharModal()">
+  <div class="modal-box">
+    <button class="fechar" onclick="fecharModal()" aria-label="Fechar">✕</button>
+    <div id="modalConteudo"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="dc.js"></script>
+</body>
+</html>
